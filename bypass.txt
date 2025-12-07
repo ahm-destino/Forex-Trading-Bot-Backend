@@ -1,0 +1,101 @@
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+venv\Scripts\activate
+
+"MetaQuotes-Demo" server. The platform generated login credentials (Login: 5042060088, Password: Mj*fUnE5, Investor read-only: -05XtGl)
+
+    File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request    
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\trading_bot_setup_with_flask\app.py", line 255, in getUserTradingDetails
+    return getUserAccountInfo(), 200
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\trading_bot_setup_with_flask\app.py", line 80, in getUserAccountInfo
+    return jsonify(usersDetails)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify   
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 214, in response  
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 179, in dumps     
+    return json.dumps(obj, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)     
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 121, in _default  
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type Series is not JSON serializable     
+Error on request:
+Traceback (most recent call last):
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\werkzeug\serving.py", line 370, in run_wsgi     
+    execute(self.server.app)
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\werkzeug\serving.py", line 331, in execute      
+    application_iter = app(environ, start_response)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request    
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\trading_bot_setup_with_flask\app.py", line 255, in getUserTradingDetails
+    return getUserAccountInfo(), 200
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\trading_bot_setup_with_flask\app.py", line 80, in getUserAccountInfo
+    return jsonify(usersDetails)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify   
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 214, in response  
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 179, in dumps     
+    return json.dumps(obj, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)     
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "c:\Users\LENOVO\trading_bot_setup_with_flask\venv\Lib\site-packages\flask\json\provider.py", line 121, in _default  
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type Series is not JSON serializable  

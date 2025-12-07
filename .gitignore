@@ -1,0 +1,29 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folder
+venv
+venv/
+env/
+myvenv/
+doytvenv/       
+.venv/
+
+# Environment / secret files
+.env
+.env.*        
+*.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VSCode / IDE stuff
+.vscode/
+.idea/
+
+# Logs
+*.log
